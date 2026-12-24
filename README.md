@@ -27,14 +27,6 @@
     <a href="https://tryhackme.com/r/p/jondmarien">
       <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=TryHackMe&logoColor=white" />
     </a>
-  </p>
-  
-  <!--Youtube, Twitch, etc.-->
-  <p align='center'>
-    <a href="https://www.youtube.com/@SirChronoblaze?sub_confirmation=1">
-      <img alt="YouTube Channel Subscribers" src="https://img.shields.io/youtube/channel/subscribers/UC2ZL1XH9cWgTbL9BtZNNtgA">
-      <img alt="YouTube Channel Views" src="https://img.shields.io/youtube/channel/views/UC2ZL1XH9cWgTbL9BtZNNtgA">
-    </a>
     <a href="https://www.twitch.tv/sirchronoblaze">
       <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Jon M's Twitch Streams"" />        
     </a>
